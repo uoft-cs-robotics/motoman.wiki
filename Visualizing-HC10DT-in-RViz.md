@@ -1,1 +1,6 @@
-- Instructions go here 
+- Run the following instructions to start RViz and robot's joint_state publisher
+    - `cd $HOME/motoman_ws && source devel/setup.bash`
+    - `roslaunch motoman_hc10_support load_hc10dt.launch`
+    - In a new terminal, `roslaunch motoman_hc10_support robot_state_visualize_hc10dt.launch controller:=yrc1000 robot_ip:=192.168.1.31`
+    - Make the robot to get into "Teach Mode" to be able to move the robot using the pendant 
+    - Turn on the "Servo" on the Robot arm through the controller, now try to move the robot joints, you should be able to visualize the robot in the Rviz window 
