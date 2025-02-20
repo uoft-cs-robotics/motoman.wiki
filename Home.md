@@ -10,8 +10,8 @@ Welcome to the motoman wiki! Here you will find links to the wiki for the Yaskaw
     - See [here](https://knowledge.motoman.com/hc/en-us/articles/4405490891543-Understanding-Network-Settings) to find the IP of the robot controller 
 - LAN connection between ROS1 computer and the YRC1000micro robot controller
 - clone the repository and compile the ros package 
-    - `mkdir -p motoman_ws/src && cd motoman_ws/src`
-    - `git clone https://github.com/uoft-cs-robotics/motoman && cd ..`
+    - `mkdir -p $HOME/motoman_ws/src && cd $HOME/motoman_ws/src`
+    - `git clone https://github.com/uoft-cs-robotics/motoman && cd $HOME/motoman_ws`
     - `catkin_make`
 
    
