@@ -1,7 +1,7 @@
 Welcome to the motoman wiki! Here you will find links to the wiki for the Yaskawa HC10DT robot + YRC1000micro + a smart pendant to perform- 
-- joint trajectory streaming 
-- visualizing the HC10DT robot in RViz during motion 
-- MoveIT with the HC10DT robot 
+- [Joint trajectory streaming](https://github.com/uoft-cs-robotics/motoman/wiki/Streaming-Joint-Space-Trajectories) 
+- [visualizing the HC10DT robot in RViz during motion](https://github.com/uoft-cs-robotics/motoman/wiki/Visualizing-HC10DT-in-RViz)
+- [MoveIT with the HC10DT robot](https://github.com/uoft-cs-robotics/motoman/wiki/Motion-Planning-with-MoveIT-and-HC10DT) 
 
 
 ## Prerequisites 
