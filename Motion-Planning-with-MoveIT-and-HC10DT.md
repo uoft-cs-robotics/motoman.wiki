@@ -1,1 +1,5 @@
-- Instructions go here 
+- Run the following instructions to start MoveIT and RViz Gui Interface 
+    - `cd $HOME/motoman_ws && source devel/setup.bash`
+    - `roslaunch motoman_hc10_moveit_config moveit_planning_execution.launch sim:=false robot_ip:=192.168.1.31 controller:=yrc1000`
+    - Now you can either use the RViz GUI to command desired end-effector positions or command them through Python. For example, checkout this [example]() script
+- Known Issues
