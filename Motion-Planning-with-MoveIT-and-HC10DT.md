@@ -11,7 +11,7 @@
         - Checkout this [script](https://github.com/uoft-cs-robotics/motoman/blob/kinetic-devel/motoman_hc10_moveit_config/scripts/add_interferences.py) to edit the obstacles that you'd like to add to the planning scene. 
 
 
-- Known Issues: 
+## Known Issues:
     - Robot controller erroring out with "near singularity error" when executing motions. 
         - This has been recorded in these issues [#3452](https://github.com/moveit/moveit/issues/3452) and [#557](https://github.com/ros-industrial/motoman/discussions/557)
     - time taking too long error:
