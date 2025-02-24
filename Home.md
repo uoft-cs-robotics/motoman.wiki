@@ -2,6 +2,8 @@ Welcome to the motoman wiki! Here you will find links to the wiki for the Yaskaw
 - [Joint trajectory streaming](https://github.com/uoft-cs-robotics/motoman/wiki/Streaming-Joint-Space-Trajectories) 
 - [visualizing the HC10DT robot in RViz during motion](https://github.com/uoft-cs-robotics/motoman/wiki/Visualizing-HC10DT-in-RViz)
 - [MoveIT with the HC10DT robot](https://github.com/uoft-cs-robotics/motoman/wiki/Motion-Planning-with-MoveIT-and-HC10DT) 
+- [Instructions to Install MotoROS2 for HC10DT](https://github.com/uoft-cs-robotics/motoman/wiki/MotoROS2-installation-for-HC10DT---Smart-Pendant---YRC1000-micro)
+- [Joint trajectory streaming via ROS2](https://github.com/uoft-cs-robotics/motoman/wiki/MotoROS2-Trajectory-streaming-example-script) 
 
 
 ## Prerequisites 
